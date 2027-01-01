@@ -39,7 +39,7 @@ toml = { version = "1.1.2", features = [ "preserve_order" ] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 typed-builder = "0.23.2"
-walkdir = "2.5.0"
+walkdir = "3.0.0"
 yansi = "1"
 
 [dev-dependencies]
